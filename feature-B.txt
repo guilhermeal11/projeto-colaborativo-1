@@ -1,1 +1,1 @@
-test
+print("isso sim é um teste")
